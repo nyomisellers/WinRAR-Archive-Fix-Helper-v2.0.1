@@ -1,0 +1,16 @@
+====================================================================
+WinRAR Archive Fix & Workflow Helper — Changelog
+====================================================================
+
+[v1.0.0] - 2026-12-17
+---------------------
+Fixed:
+- Resolved extraction stalls caused by locked or leftover Rar$* temp directories.
+- Fixed silent file skips on deep directory paths exceeding standard Windows path limits.
+- Improved CLI exit-code handling when processing corrupted or multi-volume archives.
+
+Added:
+- Pre-extraction archive integrity and safe-path validation check.
+- Automated cleanup routine for temporary extraction artifacts.
+- Standalone Windows Installer (.msi) and portable executable (.exe) builds.
+- SHA-256 checksum verification file for all release binaries.
